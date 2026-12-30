@@ -1,6 +1,6 @@
 // Install guide, offline use and update button. Written by the publish-app-github skill; settings are in pwa.json.
 {
-const PV='1.2';
+const PV='1.3';
 const K={"names": {"ar": "جدول التطور", "en": "Dev Table"}, "color": "#ffcd2e", "slug": "dev-table", "lang": "en"};
 const ic=p=>`<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${p}"/></svg>`;
 const lone=matchMedia('(display-mode: standalone)').matches||navigator.standalone, ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);

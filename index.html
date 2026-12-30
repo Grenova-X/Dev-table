@@ -77,7 +77,7 @@ details.box+details.box{margin-top:0}
 @media(min-width:700px){.st{font-size:17px;padding-inline:8px}#lad td{padding-inline:4px}}
 dialog{border:0;border-radius:16px;padding:20px;background:var(--bg);color:var(--ink);width:min(94vw,480px);max-height:88vh;overflow:auto}dialog::backdrop{background:#0009}
 dialog h2{margin-bottom:8px}dialog ul{list-style:none;margin:12px 0;padding:0}dialog li{display:grid;grid-template-columns:54px 1fr;gap:8px;padding:9px 0;border-top:1px solid var(--line)}dialog li small{display:block;font-size:15px;color:var(--soft);line-height:1.4;margin-top:2px}dialog li small.f{color:var(--red)}
-dialog .main{width:100%;margin-top:10px}.fig{fill:none;stroke:currentColor;stroke-width:7;stroke-linejoin:round;stroke-linecap:round}
+dialog .main,#d-x{width:100%;margin-top:10px}.fig{fill:none;stroke:currentColor;stroke-width:7;stroke-linejoin:round;stroke-linecap:round}
 .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:10px}.cards button{border:2px solid var(--line);background:#fff;color:#191d3a;padding:5px}.cards svg{width:100%;display:block}
 #d-c>svg{display:block;width:100%;height:min(60vh,340px);background:#fff;color:#191d3a;border-radius:10px}.sw{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:14px}.sw i{height:120px;border-radius:12px}
 /* result */
@@ -89,6 +89,9 @@ dialog .main{width:100%;margin-top:10px}.fig{fill:none;stroke:currentColor;strok
 .dq strong{font-size:27px;line-height:1;font-weight:700}.dq span{font-weight:600;line-height:1.25}.dq small{display:block;font-weight:400;font-size:14px;color:var(--soft)}
 .dq .mid{background:var(--now)}.dq .low{background:var(--redbg)}.dq .low strong,.dq .low span{color:var(--red)}.dq .tot{background:none;border-top:2px solid var(--ink);border-radius:0}
 .tally{background:var(--pale);border-radius:10px;padding:12px 14px;margin-top:16px}.tally b,.tally span{display:block}.tally span{margin-top:2px}.tally.met{background:var(--redbg)}.tally.met span{color:var(--red);font-weight:600}.ask{background:var(--now);border-radius:10px;padding:10px 14px;margin-top:14px;max-width:62ch}
+.sbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px}.sbar p{flex:1 1 150px;line-height:1.25}.sbar p b{display:block;font-size:19px;overflow-wrap:anywhere}.sbar p span{font-size:14px;color:var(--soft)}
+.lb{display:block;font-weight:600;margin-top:10px}.lb input{display:block;width:100%;min-height:50px;margin-top:4px;font:inherit;font-size:18px;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:9px;padding:0 12px}
+dialog .kids li{display:flex;gap:8px;align-items:center;grid-template-columns:none}.kid{flex:1;background:none;border:0;padding:4px 0;text-align:start}.kid b,.kid span{display:block}.kid b{font-size:18px;overflow-wrap:anywhere}.kid span{font-size:15px;color:var(--soft);line-height:1.35}.kid i{font-style:normal;font-weight:600;color:var(--ink)}.kid i.bad{color:var(--red)}
 fieldset{border:0;padding:0;margin:14px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:4px 10px}legend{font-weight:600;margin-bottom:4px}fieldset label{font-size:14px;color:var(--soft)}fieldset select{display:block;width:100%;background:var(--bg);color:var(--ink);border:2px solid var(--line);padding:0 10px;font-size:16px}
 #sum{border:2px solid var(--line);border-radius:12px;padding:16px;margin-block:12px;overflow-wrap:anywhere}#sum .who{font-weight:600}#sum .brief{font-size:19px;line-height:1.35;margin-top:4px}
 #sum section{margin-top:20px}#sum h3{margin:0 0 6px;font-size:18px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 12px;border-bottom:2px solid var(--ink);padding-bottom:4px}#sum h3 span{color:var(--link)}#sum h3 .bad{color:var(--red)}
@@ -116,10 +119,10 @@ footer{background:var(--yel);color:#191d3a;padding-block:26px 40px}footer p,foot
 <li>Age 6: Scharf, with <a href="https://www.healthlinkbc.ca/healthwise/milestones-6-year-olds">HealthLink BC</a> and <a href="https://www.pedscases.com/sites/default/files/children.pdf">PedsCases</a>. Our teaching files stop at 5.</li>
 <li>Next steps: <a href="https://cps.ca/en/documents/position/Assessing-GDD-IDD">Canadian Paediatric Society on global developmental delay</a>, and <a href="https://gpnotebook.com/en-GB/pages/paediatrics/motor-development-delay-or-regression-and-unsteadiness-in-a-child-nice-guidance-suspected-neurological-conditions-recognition-and-referral">NICE referral points</a>.</li>
 </ul>
-<p>Developmental age is the middle value across the tasks marked in that domain. The quotient (DQ) is developmental age divided by actual age, times 100: 85 or more is the expected range, 71 to 84 mild to moderate delay, 70 or less significant delay. Only a standardised test can confirm it.</p><p style="margin-top:10px">A teaching and bedside aid, not a validated screening test. It never replaces a standardised tool or senior review. Marks stay on this phone only; do not write names into the copied summary.</p></div></footer></div>
+<p>Developmental age is the middle value across the tasks marked in that domain. The quotient (DQ) is developmental age divided by actual age, times 100: 85 or more is the expected range, 71 to 84 mild to moderate delay, 70 or less significant delay. Only a standardised test can confirm it.</p><p style="margin-top:10px">A teaching and bedside aid, not a validated screening test. It never replaces a standardised tool or senior review. Marks and saved children stay on this phone only. Do not write names in a label or in the copied summary.</p></div></footer></div>
 <div id="bar"><div class="w"><p id="b-t" role="status"></p><button class="main" id="b-n"></button></div></div>
 <div id="toast" hidden role="status"><span id="t-t"></span><button id="t-u">Undo</button></div>
-<dialog id="dlg"><div id="d-c"></div><button class="main" id="d-x">Close</button></dialog>
+<dialog id="dlg"><div id="d-c"></div><button class="plain" id="d-x">Close</button></dialog>
 </div>
 
 <script>
@@ -207,9 +210,38 @@ const SET={old:[['1½','years',18,24],['2','years',24,36],['3','years',36,48],['
 const TABS=['age','g','f','s','o','result'],HASH={age:'age',g:'gross',f:'fine',s:'speech',o:'social',result:'result',extra:'behaviour'};
 // k[task] = index of best step, or -1-n when step n was missed and nothing below it is marked
 let st={y:null,m:0,ga:40,k:{},h:{},set:null,v:2,ex:'au'},undo=null,tab='age';
-const KEY='dev-table-state',save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch{}};
+const KEY='dev-table-state',save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch{}keep()};
 // version 1.2 added a step inside these tasks, so older marks move along by one
 const mig=s=>{if(s.v===2)return;s.v=2;for(const [t,i] of Object.entries({stand:1,gest:2,dress:1,solve:2})){const k=s.k?.[t];if(k===undefined)continue;const n=k<0?-1-k:k;if(n>=i)s.k[t]=k<0?k-1:k+1}};
+// ---------- saved children: this phone only, never sent anywhere
+const KEEP='dev-table-saved',esc=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+let sv=[];
+const load=()=>{try{const a=JSON.parse(localStorage.getItem(KEEP));if(Array.isArray(a))sv=a}catch{}};
+const store=()=>{try{localStorage.setItem(KEEP,JSON.stringify(sv));return true}catch{return false}};
+const snap=()=>JSON.parse(JSON.stringify({y:st.y,m:st.m,ga:st.ga,k:st.k,h:st.h,set:st.set,v:2}));
+const cur=()=>st.id&&sv.find(x=>x.id===st.id);
+// an open child is kept up to date as you mark
+function keep(){const c=cur();if(!c)return;const s=snap();if(JSON.stringify(s)===JSON.stringify(c.s))return;c.s=s;c.t=Date.now();if(!store())toast('Not saved: this phone\'s storage is full or blocked')}
+const used=()=>st.y!==null||Object.keys(st.k).length||Object.values(st.h).some(Boolean);
+const blank=()=>({y:null,m:0,ga:40,k:{},h:{},set:null,id:undefined,wr:undefined,nx:undefined,hx:undefined,hi:undefined});
+const peek=(s,f)=>{const o=st;st={...st,...s};try{return f()}finally{st=o}};
+const day=t=>new Date(t).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
+function sbar(){const c=cur();return`<div class="sbar">${c?`<p><b>${esc(c.label)}</b><span>Saved. Changes are kept as you go.</span></p><button class="sm" id="b-label">Rename</button>`:`<button class="plain" id="b-save" ${used()?'':'disabled'}>Save this child</button>`}<button class="plain" id="b-list">Saved children${sv.length?` (${sv.length})`:''}</button></div>`}
+function dSave(msg='',val){
+  const c=cur();$('d-c').innerHTML=`<h2 id="d-h">${c?'Change the label':'Save this child'}</h2><label for="lb" class="lb">Label<input id="lb" maxlength="30" autocomplete="off" placeholder="Bed 4" value="${esc(val??c?.label??'')}" aria-describedby="lb-n"></label><p class="note" id="lb-n"><b>Do not use a name or hospital number.</b> A bed, clinic slot or your own code is enough. It is saved on this phone only.</p>${msg?`<p class="ask" role="alert">${msg}</p>`:''}<button class="main" id="b-ok" style="margin-top:12px">Save</button>`;
+  if(!$('dlg').open)$('dlg').showModal();$('lb').focus()}
+function doSave(){
+  const l=$('lb').value.trim().replace(/\s+/g,' ');
+  if(!l)return dSave('Type a label first.');
+  if((l.match(/\d/g)||[]).length>4)return dSave('That looks like a hospital or phone number. Use a short code.',l);
+  const c=cur();if(c)c.label=l;else{const id='c'+Date.now().toString(36);sv.unshift({id,label:l,t:Date.now(),s:snap()});st.id=id}
+  if(!store()){if(!c){sv.shift();st.id=undefined}return dSave('This phone blocked the save. Its storage may be full, or the browser may be in private mode.',l)}
+  $('dlg').close();draw();toast(c?'Label changed':'Saved on this phone')}
+function dList(){
+  const open=st.id;sv.sort((a,b)=>b.t-a.t);
+  $('d-c').innerHTML=`<h2 id="d-h">Saved children</h2>${sv.length?`<ul class="kids">${sv.map(c=>peek(c.s,()=>{const R=K.map(d=>[d,level(d)]).filter(x=>!x[1].none);return`<li><button class="kid" data-open="${esc(c.id)}"><b>${esc(c.label)}${c.id===open?' (open)':''}</b><span>${chron()===null?'Age not set':ageTxt()} · ${day(c.t)}</span><span>${R.length?R.map(([d,x])=>`${DOM[d][1]} <i class="${x.bad?'bad':''}">${x.short}</i>`).join(', '):'Nothing marked'}</span></button><button class="sm" data-del="${esc(c.id)}" aria-label="Delete ${esc(c.label)}">Delete</button></li>`})).join('')}</ul>`:'<p>No children saved yet. Mark a child, then tap Save this child.</p>'}<p class="note">These stay on this phone. They are lost if you delete the app or clear the browser.</p>${sv.length>1?'<button class="sm" id="b-wipe">Delete all</button>':''}`;
+  if(!$('dlg').open)$('dlg').showModal();$('dlg').scrollTop=0}
+
 const chron=()=>st.y===null?null:st.y*12+st.m;
 const age=()=>{const c=chron();return c===null?null:c<24&&st.ga<37?Math.max(0,c-(40-st.ga)/4.345):c};
 const setNow=()=>st.set||((age()??48)<18?'baby':'old');
@@ -283,6 +315,7 @@ const ticks=(L,c='')=>L.map(([id,t,s])=>`<label class="tick ${c}"><input type="c
 function vAge(){
   const a=age(),c=chron(),R=K.map(d=>[d,level(d)]);
   return`<h1 tabindex="-1" id="h1">How old is the child?</h1>
+${sbar()}
 <div class="q"><h2>Years</h2><div class="pick">${[0,1,2,3,4,5,6].map(i=>`<button id="y-${i}" data-y="${i}" aria-pressed="${st.y===i}">${i}</button>`).join('')}</div></div>
 <div class="q"><h2>Months</h2><div class="pick mo">${[...Array(12).keys()].map(i=>`<button id="m-${i}" data-m="${i}" aria-pressed="${st.y!==null&&st.m===i}">${i}</button>`).join('')}</div></div>
 <div class="prem"><label for="ga">Born early?</label><select id="ga"><option value="40">No, 37 weeks or later</option>${[...Array(15).keys()].map(i=>`<option value="${36-i}" ${st.ga===36-i?'selected':''}>${36-i} weeks</option>`).join('')}</select></div>
@@ -290,7 +323,7 @@ function vAge(){
 <div class="q"><h2>Which domain?</h2><div class="go">${R.map(([d,r])=>`<button id="go-${d}" data-go="${d}">${DOM[d][0]}<span>${r.none?'':r.short}</span></button>`).join('')}</div></div>
 <details class="box" id="hx" ${st.hx?'open':''}><summary>Before you touch the child</summary>${ticks(HX)}</details>
 <details class="box" id="hi" ${st.hi?'open':''}><summary>History to take</summary>${ticks(HI)}</details>
-<div class="acts" style="margin-top:24px"><button class="plain" id="b-dq">Quotient calculator</button><button class="plain" id="b-new">Clear for a new child</button></div>`;
+<div class="acts" style="margin-top:24px"><button class="plain" id="b-dq">Quotient calculator</button><button class="plain" id="b-new">Start a new child</button></div>`;
 }
 function vDom(d){
   const s=setNow(),C=SET[s],a=age(),ci=a===null?-1:C.findIndex((c,i)=>a+.25>=c[2]&&(a+.25<c[3]||i===C.length-1));
@@ -310,6 +343,7 @@ function vDom(d){
 function vRes(){
   const v=verdict(),a=age(),pc=m=>Math.min(100,Math.max(0,m/72*100)),o=all(v.R);
   return`<h1 tabindex="-1" id="h1">${v.head}</h1>${v.why?`<p style="margin-top:10px">${v.why}</p>`:''}
+${sbar()}
 <div class="res">${K.map(d=>{const r=v.R[d];return`<button id="r-${d}" data-go="${d}"><b>${DOM[d][1]}</b><div class="trk">${r.none?'':`<i style="width:${pc(r.v)}%"></i>${a!==null&&r.v<a&&!r.least?`<u style="left:${pc(r.v)}%;width:${pc(a)-pc(r.v)}%"></u>`:''}`}${a===null?'':`<s style="left:${pc(a)}%"></s>`}</div><span class="${r.bad?'bad':''}">${r.none?'Not tested':r.short}</span></button>`}).join('')}</div>
 <p class="note">${a===null?'':`The yellow marker is the child's age, ${lg(round(a))}.`} Tap a domain to go back to it.</p>
 <div class="q"><h2>Developmental quotient</h2>${a!==null&&a<12?'<p class="note">Not used under 1 year, because a few weeks change it too much.</p>':!v.T.length||a===null?'<p class="note">Set the age and mark a domain, or use the calculator.</p>':`<div class="dq">${v.T.map(d=>{const r=v.R[d];if(r.q===null)return`<div><b>${DOM[d][1]}</b><strong>–</strong><span>Mark at least 2 tasks</span></div>`;const b=r.least&&r.q<85?['','Mark more tasks']:band(r.q);return`<div class="${b[0]}"><b>${DOM[d][1]}</b><strong>${r.least&&r.q<100?'≥ ':''}${r.q>=100?'100+':r.q}</strong><span>${b[1]}<small>${lg(r.v)} ÷ ${ageShort()} × 100</small></span></div>`}).join('')}${o===null?'':`<div class="tot"><b>Average</b><strong>${o}</strong><span>All 4 domains<small>Hides a delay in one domain, so read each row</small></span></div>`}</div>`}
@@ -318,7 +352,7 @@ function vRes(){
 <details class="box" id="wr" ${st.wr?'open':''}><summary>Any warning signs?</summary>${ticks(WR,'warn')}</details>
 <div class="go" style="border-top:1px solid var(--line);padding-block:12px"><button id="go-extra" data-go="extra">Autism and ADHD checklists<span>${beh().length?'Started':'Open'}</span></button></div>
 <details class="box" id="nx" ${st.nx?'open':''}><summary>Next steps to arrange</summary>${ticks(NX)}</details>
-<div class="acts" style="margin-top:22px"><button class="plain" id="b-new">Clear for a new child</button></div>`;
+<div class="acts" style="margin-top:22px"><button class="plain" id="b-new">Start a new child</button></div>`;
 }
 const ageShort=()=>{const a=age(),c=chron();return a!==c?Math.round(a)+' months':ageTxt()};
 // stand-alone quotient calculator
@@ -362,15 +396,21 @@ $('app').addEventListener('click',async e=>{
   if(D.none){const v=-1-D.first;if(st.k[D.none]!==undefined&&st.k[D.none]<+D.first&&b.getAttribute('aria-pressed')==='true')delete st.k[D.none];else st.k[D.none]=v;return draw(b.id)}
   if(D.info)return info(LAD.find(l=>l.id===D.info));
   if(D.card){$('d-c').innerHTML=D.card==='colours'?'<div class="sw">'+['#d62828','#2347c5','#ffcd2e','#1f9d4d'].map(c=>`<i style="background:${c}"></i>`).join('')+'</div>':fig(D.card);return}
+  if(b.id==='b-save'||b.id==='b-label')return dSave();
+  if(b.id==='b-ok')return doSave();
+  if(b.id==='b-list')return dList();
+  if(D.open){const c=sv.find(x=>x.id===D.open);if(!c)return;const old=JSON.stringify(st),lose=!cur()&&used();const s=JSON.parse(JSON.stringify(c.s));mig(s);st={...st,...blank(),...s,id:c.id};$('dlg').close();go('result');draw();return toast('Opened '+c.label,lose?()=>{st=JSON.parse(old);draw()}:null)}
+  if(D.del||b.id==='b-wipe'){const old=JSON.stringify(sv),oid=st.id;sv=D.del?sv.filter(x=>x.id!==D.del):[];if(!cur())st.id=undefined;store();draw();const n=D.del?'Deleted':'All deleted';$('dlg').close();return toast(n,()=>{sv=JSON.parse(old);st.id=oid;store();draw()})}
   if(b.id==='d-x')return $('dlg').close();
   if(b.id==='b-n')return go(next());
   if(b.id==='b-dq'){const a=Math.round(age()??48),t=K.map(level).find(r=>!r.none),v=Math.round(t?t.v:a);dq={dqy:Math.floor(v/12),dqm:v%12,dqa:Math.floor(a/12),dqn:a%12};calc();$('dlg').showModal();$('dlg').scrollTop=0;return}
-  if(b.id==='b-new'){const old=JSON.stringify(st);st={...st,y:null,m:0,ga:40,k:{},h:{},set:null,wr:undefined,nx:undefined,hx:undefined,hi:undefined};go('age');draw();return toast('Cleared',()=>{st=JSON.parse(old);draw()})}
+  if(b.id==='b-new'){const old=JSON.stringify(st);const had=cur();st={...st,...blank()};go('age');draw();return toast(had?had.label+' is saved. New child started':'Cleared without saving',()=>{st=JSON.parse(old);draw()})}
   if(b.id==='t-u'){undo?.();$('toast').hidden=true;return}
   if(b.id==='b-copy'){try{await navigator.clipboard.writeText(verdict().text);toast('Summary copied')}catch{const r=document.createRange();r.selectNodeContents($('sum'));const s=getSelection();s.removeAllRanges();s.addRange(r);toast('Press and hold the summary to copy it')}}
 });
+$('app').addEventListener('keydown',e=>{if(e.target.id==='lb'&&e.key==='Enter'){e.preventDefault();doSave()}});
 $('app').addEventListener('change',e=>{if(e.target.id in(dq||{})){dq[e.target.id]=+e.target.value;calc();return $(e.target.id).focus()}const h=e.target.dataset.h;if(h){st.h[h]=e.target.checked;for(const i of['hx','hi','wr','nx'])if($(i))st[i]=$(i).open;draw(e.target.id)}if(e.target.id==='ga'){st.ga=+e.target.value;st.set=null;draw('ga')}});
-const start=d=>{let s=d?.h?d:null;try{if(!s)s=JSON.parse(localStorage.getItem(KEY));}catch{}if(s){mig(s);st={...st,...s}}page()};
+const start=d=>{load();let s=d?.h?d:null;try{if(!s)s=JSON.parse(localStorage.getItem(KEY));}catch{}if(s){mig(s);st={...st,...s}}page()};
 start();
 
 }
