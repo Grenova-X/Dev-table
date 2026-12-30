@@ -72,19 +72,27 @@ details.box+details.box{margin-top:0}
 .st.y{background:var(--blue);border-color:var(--blue);color:#fff}.st.best{box-shadow:inset 0 0 0 2px var(--blue),inset 0 0 0 4px #fff}
 .st.l{background:var(--redbg);border-color:transparent;color:var(--red)}.st.r{background:#c9211e;border-color:#c9211e;color:#fff;font-weight:600}
 #lad .dn{height:auto;font-size:15px;color:var(--red);padding:0 4px 8px}.dn button{background:none;border:0;text-decoration:underline;font-weight:600;padding:0 2px}
-@media(max-width:699px){.baby .st{font-size:14px;padding-inline:0}.baby .st.best{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--blue)}}
+@media(max-width:699px){#lad .st{font-size:14px;padding-inline:0}#lad .st.best{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--blue)}}
+@media(max-width:374px){#lad .st{font-size:13px;letter-spacing:-.01em}}
 @media(min-width:700px){.st{font-size:17px;padding-inline:8px}#lad td{padding-inline:4px}}
 dialog{border:0;border-radius:16px;padding:20px;background:var(--bg);color:var(--ink);width:min(94vw,480px);max-height:88vh;overflow:auto}dialog::backdrop{background:#0009}
 dialog h2{margin-bottom:8px}dialog ul{list-style:none;margin:12px 0;padding:0}dialog li{display:grid;grid-template-columns:54px 1fr;gap:8px;padding:9px 0;border-top:1px solid var(--line)}dialog li small{display:block;font-size:15px;color:var(--soft);line-height:1.4;margin-top:2px}dialog li small.f{color:var(--red)}
 dialog .main{width:100%;margin-top:10px}.fig{fill:none;stroke:currentColor;stroke-width:7;stroke-linejoin:round;stroke-linecap:round}
-.cards{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:10px}.cards button{border:2px solid var(--line);background:#fff;color:#191d3a;padding:5px}.cards svg{width:100%;display:block}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:10px}.cards button{border:2px solid var(--line);background:#fff;color:#191d3a;padding:5px}.cards svg{width:100%;display:block}
 #d-c>svg{display:block;width:100%;height:min(60vh,340px);background:#fff;color:#191d3a;border-radius:10px}.sw{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:14px}.sw i{height:120px;border-radius:12px}
 /* result */
 .res{display:grid;gap:4px;margin-block:20px 0}
 .res button{display:grid;grid-template-columns:64px minmax(0,1fr) 78px;gap:10px;align-items:center;text-align:start;background:none;border:0;padding:4px 0;min-height:50px}
 .res b{font-weight:700}.res span{font-weight:600;text-align:end;font-size:16px}.res .bad{color:var(--red)}
 .trk{position:relative;height:26px;background:var(--pale);border-radius:6px}.trk i{position:absolute;inset:0 auto 0 0;background:var(--blue);border-radius:6px 0 0 6px}.trk u{position:absolute;top:0;bottom:0;background:#e2685f}.trk s{position:absolute;top:-5px;bottom:-5px;width:7px;margin-left:-4px;background:var(--yel);outline:1.5px solid #191d3a;border-radius:3px}
-#sum{white-space:pre-wrap;background:var(--pale);border-radius:12px;padding:16px;margin-block:12px;overflow-wrap:anywhere}
+.dq{display:grid;gap:6px;margin-block:10px 14px}.dq>div{display:grid;grid-template-columns:72px 84px minmax(0,1fr);gap:10px;align-items:center;background:var(--pale);border-radius:10px;padding:9px 14px}
+.dq strong{font-size:27px;line-height:1;font-weight:700}.dq span{font-weight:600;line-height:1.25}.dq small{display:block;font-weight:400;font-size:14px;color:var(--soft)}
+.dq .mid{background:var(--now)}.dq .low{background:var(--redbg)}.dq .low strong,.dq .low span{color:var(--red)}.dq .tot{background:none;border-top:2px solid var(--ink);border-radius:0}
+fieldset{border:0;padding:0;margin:14px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:4px 10px}legend{font-weight:600;margin-bottom:4px}fieldset label{font-size:14px;color:var(--soft)}fieldset select{display:block;width:100%;background:var(--bg);color:var(--ink);border:2px solid var(--line);padding:0 10px;font-size:16px}
+#sum{border:2px solid var(--line);border-radius:12px;padding:16px;margin-block:12px;overflow-wrap:anywhere}#sum .who{font-weight:600}#sum .brief{font-size:19px;line-height:1.35;margin-top:4px}
+#sum section{margin-top:20px}#sum h3{margin:0 0 6px;font-size:18px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 12px;border-bottom:2px solid var(--ink);padding-bottom:4px}#sum h3 span{color:var(--link)}#sum h3 .bad{color:var(--red)}
+#sum table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15px;line-height:1.3}#sum tr>*{text-align:start;vertical-align:top;padding:7px 6px 7px 0;border-bottom:1px solid var(--line);font-weight:400}#sum thead th{color:var(--soft);font-size:14px;padding-block:3px}#sum tbody th{font-weight:600}#sum small{color:var(--soft);font-size:13px;white-space:nowrap}#sum .red,#sum .red small{color:var(--red);font-weight:600}#sum .red small{white-space:normal}
+#sum .imp{background:var(--pale);border-radius:10px;padding:12px 14px}#sum .imp h3{border:0;padding:0;margin-bottom:2px}#sum ul{margin:0;padding-inline-start:20px}button:disabled{opacity:.4}
 .acts{display:flex;flex-wrap:wrap;gap:10px}
 footer{background:var(--yel);color:#191d3a;padding-block:26px 40px}footer p,footer li{font-size:15px;max-width:75ch}footer ul{padding-inline-start:20px;margin:10px 0}footer a{color:inherit}
 #toast{position:fixed;inset:auto 16px 84px;margin:auto;max-width:420px;background:var(--ink);color:var(--bg);border-radius:10px;padding:6px 8px 6px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px;z-index:9;min-height:50px}#toast button{background:none;border:0;font-weight:700;padding:0 14px}
@@ -102,9 +110,10 @@ footer{background:var(--yel);color:#191d3a;padding-block:26px 40px}footer p,foot
 <li>D: <a href="https://doi.org/10.1093/pch/17.10.561">Dosman et al., evidence-based milestone ages, Paediatr Child Health 2012</a>.</li>
 <li>C: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9680195">CDC milestones, Zubler et al., Pediatrics 2022</a>. These are ages by which at least 75% of children manage a skill.</li>
 <li>W: <a href="https://pubmed.ncbi.nlm.nih.gov/16817682/">WHO Motor Development Study 2006</a>, which included children in Oman.</li>
+<li>Age 6: Scharf, with <a href="https://www.healthlinkbc.ca/healthwise/milestones-6-year-olds">HealthLink BC</a> and <a href="https://www.pedscases.com/sites/default/files/children.pdf">PedsCases</a>. Our teaching files stop at 5.</li>
 <li>Next steps: <a href="https://cps.ca/en/documents/position/Assessing-GDD-IDD">Canadian Paediatric Society on global developmental delay</a>, and <a href="https://gpnotebook.com/en-GB/pages/paediatrics/motor-development-delay-or-regression-and-unsteadiness-in-a-child-nice-guidance-suspected-neurological-conditions-recognition-and-referral">NICE referral points</a>.</li>
 </ul>
-<p>Developmental age is the middle value across the tasks marked in that domain. The quotient is developmental age divided by actual age, times 100, for ages 1 to 5. Below 70 is the usual cut-off for a significant delay, but only a standardised test can confirm it.</p><p style="margin-top:10px">A teaching and bedside aid, not a validated screening test. It never replaces a standardised tool or senior review. Marks stay on this phone only; do not write names into the copied summary.</p></div></footer></div>
+<p>Developmental age is the middle value across the tasks marked in that domain. The quotient (DQ) is developmental age divided by actual age, times 100: 85 or more is the expected range, 71 to 84 mild to moderate delay, 70 or less significant delay. Only a standardised test can confirm it.</p><p style="margin-top:10px">A teaching and bedside aid, not a validated screening test. It never replaces a standardised tool or senior review. Marks stay on this phone only; do not write names into the copied summary.</p></div></footer></div>
 <div id="bar"><div class="w"><p id="b-t" role="status"></p><button class="main" id="b-n"></button></div></div>
 <div id="toast" hidden role="status"><span id="t-t"></span><button id="t-u">Undo</button></div>
 <dialog id="dlg"><div id="d-c"></div><button class="main" id="d-x">Close</button></dialog>
@@ -120,23 +129,23 @@ const LAD=[
 ['sit','g','Head and sitting',[[3,'No head lag',4,'T','Pull gently to sitting by the hands.'],[6,'Sits propped',0,'','Round back, leaning on the hands.'],[8,'Sits steadily',9,'T','Straight back, hands free to play.','Bedside notes and class table say 9 months, the textbook has a straight back by 8. WHO: half sit alone by 5.9 months, 99% by 9.2.']]],
 ['crawl','g','Roll and crawl',[[6,'Rolls both ways',9,'S'],[9,'Crawls',0,'','Some normal children never crawl, so this step never counts against the child.']],'opt'],
 ['stand','g','Stand',[[9,'Holding on',12,'T','Pulls up to stand and stays up holding on.'],[24,'On tiptoe'],[36,'One foot, 1 second',0,'','Count aloud. Hold a hand out in case.','OSCE slides and class table say 1 second at 3 years. Scharf says 3 seconds.'],[48,'One foot, 5 seconds'],[60,'One foot, 10 seconds']]],
-['walk','g','Walk',[[12,'A few steps',18,'T','Wide-based and unsteady is normal at first.','WHO: half walk alone by 12.0 months, 99% by 17.6.'],[15,'Walks steadily',0,'','','A bedside note "steady walking after 2 years" is too late. The textbook has 15 months.'],[18,'Back- wards'],[36,'Tiptoe and sideways'],[48,'Heel to toe',0,'','Show two steps on a line.'],[60,'Heel to toe, back- wards']]],
+['walk','g','Walk',[[12,'A few steps',18,'T','Wide-based and unsteady is normal at first.','WHO: half walk alone by 12.0 months, 99% by 17.6.'],[15,'Walks steadily',0,'','','A bedside note "steady walking after 2 years" is too late. The textbook has 15 months.'],[18,'Back- wards'],[36,'Tiptoe and sideways'],[48,'Heel to toe',0,'','Show two steps on a line.','OSCE slides and class table say 4. Scharf lists it at 6, so a miss before 6 means little on its own.'],[60,'Heel to toe, back- wards']]],
 ['run','g','Run',[[18,'Runs stiffly',0,'','','Bedside notes, class table and Scharf say 18 months. OSCE slides give stiff running at 2 years.'],[36,'Runs smoothly'],[48,'Runs on tiptoe']]],
-['jump','g','Jump',[[24,'In place',48,'S','Both feet together. Show once, then ask.','Bedside notes, OSCE slides and class table say 2 years. The textbook and Scharf say about 2½, so not jumping at 2 is not a delay.'],[36,'Forwards'],[48,'Hops on one foot',72,'S','Two or three hops in a row.','All our teaching sources say 4. CDC expects it only by 5.'],[60,'Skips',72,'S','Alternating feet, not galloping.']]],
+['jump','g','Jump',[[24,'In place',48,'S','Both feet together. Show once, then ask.','Bedside notes, OSCE slides and class table say 2 years. The textbook and Scharf say about 2½, so not jumping at 2 is not a delay.'],[36,'Forwards'],[48,'Hops on one foot',72,'S','Two or three hops in a row.','All our teaching sources say 4. CDC expects it only by 5.'],[60,'Skips',72,'S','Alternating feet, not galloping.'],[72,'Skips with ease',0,'','Smooth, several in a row.','From HealthLink BC.']]],
 ['kick','g','Kick a ball',[[24,'Standing still',0,'','Roll the ball to a stop in front of the child.'],[48,'While running']]],
 ['throw','g','Throw a ball',[[24,'From the chest'],[30,'From above the head']]],
-['catch','g','Catch a ball',[[36,'Arms out in front'],[48,'Coming from above'],[60,'Close to the body',0,'','Or bounces the ball and catches it.']]],
+['catch','g','Catch a ball',[[36,'Arms out in front'],[48,'Coming from above'],[60,'Close to the body',0,'','Or bounces the ball and catches it.'],[72,'Tennis ball, 2 hands',0,'','Throw it gently from about 2 metres.','From PedsCases.']]],
 ['stairs','g','Stairs',[[18,'Up with help'],[24,'Up, 2 feet per step',0,'','Both feet land on each step.'],[36,'Up, 1 foot per step',0,'','Alternating feet. Coming down is still 2 feet per step.'],[48,'Down, 1 foot per step',0,'','Alternating feet.','Bedside notes, OSCE slides, class table and Dosman say 4. Scharf says 5, holding the rail.']]],
 ['ride','g','Ride',[[36,'Pedals a tricycle',0,'','Pushing along with the feet does not count.'],[60,'Bicycle',0,'','','Bedside notes say "may ride" at 5, class table lists it at 5. Many normal children cannot yet, so this step never counts against the child.']],'opt toy'],
 
 ['eyes','f','Look and reach',[[1.5,'Follows a face',3,'T','Move a face or bright object slowly side to side.'],[4,'Reaches for a toy',6,'T'],[6,'Passes hand to hand',9,'T','','Bedside notes, class table and Scharf say 6 months, the textbook 7.']]],
 ['pinch','f','Pick up',[[6,'Rakes with whole hand'],[9,'Thumb and finger',12,'T','Offer something small and safe to eat.'],[12,'Neat finger- tips',0,'','','Bedside notes, class table and Scharf say 12 months. The textbook has a mature grip at 10.']]],
 ['grip','f','Pencil grip',[[18,'Fist',0,'','Offer the crayon from the right, then from the left.'],[36,'Fingers',0,'','Digital or quadripod grip.'],[48,'Early tripod',0,'','Immature tripod grip.'],[60,'Tripod',0,'','Mature tripod grip.','OSCE slides: this can take until 7.']],'toy'],
-['draw','f','Draw',[[18,'Scribble',0,'','Keep the crayon at eye level first and look for squint.'],[24,'Line down',0,'','Show the card. Do not draw it yourself.','','line'],[30,'Line across',0,'','','','horizontal'],[36,'Circle',0,'','If the child has to watch you draw it first, credit about 6 months younger.','All sources agree on circle at 3 and triangle at 5.','circle'],[48,'Cross, square',60,'S','Look for four real corners on the square.','Cross: Bedside notes, OSCE slides, class table and Scharf say 4, the textbook 3½. Square: Bedside notes, class table, the textbook and Scharf say 4, OSCE slides 4½.','cross square'],[60,'Triangle',0,'','','','triangle']],'toy'],
-['person','f','Draw a person',[[36,'3 body parts',60,'S','Say "draw mama" and nothing more.','OSCE slides and class table say 3 parts at 3 years. CDC expects 3 parts by 4.'],[48,'4 body parts'],[60,'6 parts or more',0,'','Count head, eyes, arms, legs and so on.','OSCE slides say 6 parts, bedside notes and class table 10, Scharf 8 to 10. Six passes, ten is a full picture.']],'toy'],
-['write','f','Write',[[60,'First name',72,'S']],'toy'],
+['draw','f','Draw',[[18,'Scribble',0,'','Keep the crayon at eye level first and look for squint.'],[24,'Line down',0,'','Show the card. Do not draw it yourself.','','line'],[30,'Line across',0,'','','','horizontal'],[36,'Circle',0,'','If the child has to watch you draw it first, credit about 6 months younger.','All sources agree on circle at 3 and triangle at 5.','circle'],[48,'Cross, square',60,'S','Look for four real corners on the square.','Cross: Bedside notes, OSCE slides, class table and Scharf say 4, the textbook 3½. Square: Bedside notes, class table, the textbook and Scharf say 4, OSCE slides 4½.','cross square'],[60,'Triangle',0,'','','','triangle'],[72,'Diamond',0,'','Look for four clear corners, taller than wide.','From Scharf. The bedside notes, slides and milestones table stop at 5.','diamond']],'toy'],
+['person','f','Draw a person',[[36,'3 body parts',60,'S','Say "draw mama" and nothing more.','OSCE slides and class table say 3 parts at 3 years. CDC expects 3 parts by 4.'],[48,'4 body parts'],[60,'6 parts or more',0,'','Count head, eyes, arms, legs and so on.','OSCE slides say 6 parts, bedside notes and class table 10, Scharf 8 to 10. Six passes, ten is a full picture.'],[72,'12 parts or more',0,'','Add fingers, ears, hair, neck, clothes.','Scharf says 12 to 14 parts. HealthLink BC accepts 8 or more.']],'toy'],
+['write','f','Write',[[60,'First name',72,'S'],[72,'First and last name',0,'','Also ask for a short sentence.','From Scharf. The bedside notes, slides and milestones table stop at 5.']],'toy'],
 ['tower','f','Tower of cubes',[[15,'2 cubes',0,'','Hand over one cube at a time.','Bedside notes, class table and CDC say 2 cubes at 15 months. The textbook says 3.'],[18,'4 cubes',0,'','','Bedside notes, class table and Scharf say 4. OSCE slides say 3 at this age.'],[24,'6 cubes',0,'','Quick rule: age in years times 3.'],[30,'8 cubes'],[36,'9 cubes'],[48,'12 cubes']],'toy'],
-['build','f','Copy a cube model',[[36,'Bridge or train',0,'','Build one, leave it standing and ask for the same.'],[48,'6-cube stairs',0,'','Show how, then ask.','This explains the 4, 5 and 6 year answers people give. Six cubes after watching you is 4 years, ten cubes or copying a model is 5, from memory is 6.'],[60,'10-cube stairs']],'toy'],
+['build','f','Copy a cube model',[[36,'Bridge or train',0,'','Build one, leave it standing and ask for the same.'],[48,'6-cube stairs',0,'','Show how, then ask.','This explains the 4, 5 and 6 year answers people give. Six cubes after watching you is 4 years, ten cubes or copying a model is 5, from memory is 6.'],[60,'10-cube stairs'],[72,'Stairs from memory',0,'','Take your model apart first.','From Scharf. The bedside notes, slides and milestones table stop at 5.']],'toy'],
 ['sciss','f','Scissors',[[36,'Snips the edge',0,'','Child-safe scissors. Stay close.'],[48,'Cuts across the paper',0,'','The whole length of the sheet.'],[60,'Cuts out a shape',0,'','','OSCE slides and class table say 5 years. Bedside notes list cutting a shape at 4.']],'toy'],
 ['bead','f','Thread beads',[[36,'Large beads'],[48,'Small beads',0,'','Choking risk. Count them back in.']],'toy'],
 ['board','f','Shape board',[[36,'3 shapes'],[48,'6 shapes']],'toy'],
@@ -146,33 +155,36 @@ const LAD=[
 ['hear','s','Hearing',[[7,'Turns to soft voice',0,'','From out of sight. If not, get hearing tested.'],[9,'Answers to name',12,'S','Call from behind.']]],
 ['words','s','Words',[[12,'1 to 3 words',0,'','Besides mama and dada. Count words in every language used at home.'],[15,'About 5'],[18,'6 or more',18,'T, S','Words used with meaning.','Fewer than 6 at 18 months is the cut-off. Typical is more: Bedside notes, class table and Scharf say 10 to 25 words, the textbook 6 to 10.'],[24,'About 50'],[36,'About 200',0,'','Too many to count.']]],
 ['about','s','Name and details',[[24,'Own name'],[36,'Full name, age, gender',0,'','Ask three separate questions.'],[48,'Home address',0,'','The village or area is enough.'],[60,'Birth date']]],
-['sent','s','Sentences',[[24,'2 words',24,'T, S','"Want juice."'],[36,'3 words',36,'S','','The textbook prints a red flag of 2½ years but gives 2½ to 3 as the typical age, so it would flag normal children. Scharf flags it at 3. If asked for the textbook value, say 2½.'],[48,'4 words'],[60,'Future tense',0,'','"What will you do tomorrow?"','Bedside notes and class table both have future tense at 5. Past tense comes earlier: class table says 4, bedside notes 5.']]],
-['song','s','Song and story',[[36,'Sings a song'],[48,'Tells a story',0,'','"What did you do today?"']]],
+['sent','s','Sentences',[[24,'2 words',24,'T, S','"Want juice."'],[36,'3 words',36,'S','','The textbook prints a red flag of 2½ years but gives 2½ to 3 as the typical age, so it would flag normal children. Scharf flags it at 3. If asked for the textbook value, say 2½.'],[48,'4 words'],[60,'Future tense',0,'','"What will you do tomorrow?"','Bedside notes and class table both have future tense at 5. Past tense comes earlier: class table says 4, bedside notes 5.'],[72,'Repeats 8 to 10 words',0,'','Say one long sentence once and ask for it back.','From Scharf. The bedside notes, slides and milestones table stop at 5.']]],
+['song','s','Song and story',[[36,'Sings a song'],[48,'Tells a story',0,'','"What did you do today?"'],[60,'Start, middle, end',72,'S','Tell a short story, then ask for it back.'],[72,'Events in order',0,'','"Tell me everything you did this morning."','From Scharf. The bedside notes, slides and milestones table stop at 5.']]],
 ['clear','s','Clear to a stranger',[[36,'Three quarters',0,'','You are the stranger.'],[48,'All of it',60,'D']]],
 ['cmd','s','Commands',[[18,'1 step',24,'S','"Give me the ball." Keep your hands still.'],[24,'2 steps',0,'','"Take the cube and give it to mama."','Bedside notes, class table and Scharf say 2 years. OSCE slides, the textbook and CDC say 2½.'],[36,'3 steps',0,'','"Take the cube, put it on the chair, then clap."','All three teaching sources say 3 years, so that is the exam answer. Scharf and Dosman say 4, so failing at 3 is not a delay by itself.'],[48,'4 steps'],[60,'Out of order',0,'','"Before you give me the cube, touch your nose."']]],
 ['body','s','Body parts',[[15,'1 part',0,'','"Where is your nose?"'],[18,'3 parts',0,'','','Bedside notes, OSCE slides and Scharf say 3, the textbook 2.'],[24,'5 parts']]],
-['idea','s','Ideas',[[36,'On, under',0,'','"Put it on the chair. Now under it."'],[48,'Soft, hot',0,'','"Which one is soft? Which one is hot?"'],[60,'Oppo- sites',0,'','"If this is big, this one is...?"','OSCE slides say 5 years. Scharf has big and small understood by 3, so an early pass is common.']]],
+['idea','s','Ideas',[[36,'On, under',0,'','"Put it on the chair. Now under it."'],[48,'Soft, hot',0,'','"Which one is soft? Which one is hot?"'],[60,'Oppo- sites',0,'','"If this is big, this one is...?"','OSCE slides say 5 years. Scharf has big and small understood by 3, so an early pass is common.'],[72,'Odd word out',0,'','"Cat, dog, chair. Which one does not belong?"','From Scharf. The bedside notes, slides and milestones table stop at 5.']]],
 
 
 ['relate','o','Relating',[[1.5,'Smiles back',2,'T'],[6,'Wary of strangers',10,'T'],[9,'Upset when parent leaves']]],
 ['gest','o','Gestures',[[9,'Peek-a-boo'],[10,'Waves bye-bye',0,'','','OSCE slides and class table say 9 months, the textbook 10 to 12, bedside notes 12.'],[15,'Points to show you',18,'S','Point across the room too, and see if the child looks.','No pointing to share interest is also an early autism sign.']]],
-['play','o','Play',[[18,'Feeds a doll',30,'T','Symbolic play.'],[24,'Beside other children',0,'','Parallel play.'],[30,'Pretend play',36,'S','','OSCE slides say 2½ years, class table 2.'],[36,'Takes turns',42,'T'],[48,'Group role play',0,'','Such as cops and thieves.'],[60,'Games with rules']]],
-['friend','o','Friends',[[42,'Shares toys',0,'','Take this from the history.','OSCE slides and class table say after 3½ years. Bedside notes say 3.'],[48,'Has a best friend',0,'','Ask for the name.']]],
-['count','o','Counting',[[36,'To 3'],[48,'To 4',0,'','','Bedside notes, class table and Scharf say 4 at 4 years and 10 at 5. OSCE slides expect 1 to 10 at 4 and backwards at 5. CDC expects 10 by 5.'],[60,'To 10',0,'','Some examiners also ask for 10 back to 1.']]],
+['play','o','Play',[[18,'Feeds a doll',30,'T','Symbolic play.'],[24,'Beside other children',0,'','Parallel play.'],[30,'Pretend play',36,'S','','OSCE slides say 2½ years, class table 2.'],[36,'Takes turns',42,'T'],[48,'Group role play',0,'','Such as cops and thieves.'],[60,'Games with rules'],[72,'Board games',0,'','','From Scharf. The bedside notes, slides and milestones table stop at 5.']]],
+['friend','o','Friends',[[42,'Shares toys',0,'','Take this from the history.','OSCE slides and class table say after 3½ years. Bedside notes say 3.'],[48,'Has a best friend',72,'S','Ask for the name.']]],
+['feel','o','Feelings',[[72,'Guesses how a friend feels',0,'','"Your friend dropped his ice cream. How does he feel?"','From PedsCases. Scharf counts not recognising feelings as a red flag after 6.']]],
+['count','o','Counting',[[36,'To 3'],[48,'To 4',0,'','','Bedside notes, class table and Scharf say 4 at 4 years and 10 at 5. OSCE slides expect 1 to 10 at 4 and backwards at 5. CDC expects 10 by 5.'],[60,'To 10',0,'','Some examiners also ask for 10 back to 1.'],[72,'To 20',0,'','','From Scharf. The bedside notes, slides and milestones table stop at 5.']]],
+['sums','o','Sums',[[72,'Adds and takes away',0,'','"You have 3 dates and I give you 2. How many now?"','From Scharf. The bedside notes, slides and milestones table stop at 5.']]],
 ['colour','o','Colours',[[36,'1 or 2'],[48,'3 or 4',60,'S, D','Ask "what colour is this?"','OSCE slides say 3 colours, bedside notes 4, class table lists both.','colours'],[60,'Most colours']]],
-['abc','o','Letters',[[60,'Some letters',0,'','In the script the child is taught.']]],
+['abc','o','Letters and reading',[[60,'Some letters',0,'','In the script the child is taught.'],[72,'Reads simple words',0,'','Arabic or English, whichever the child is learning.','Scharf and HealthLink BC. It depends on schooling.']]],
+['time','o','Days',[[72,'Days of the week',0,'','In the language used at home.','From Scharf. The bedside notes, slides and milestones table stop at 5.']]],
 ['solve','o','Problem solving',[[6,'Looks for a dropped toy'],[9,'Finds a hidden toy',0,'','Let the child watch you hide it under a cloth.'],[18,'Uses objects properly',0,'','A brush, cup or phone.']]],
 ['eat','o','Eating',[[12,'Cup',0,'','','Bedside notes and the textbook say 12 months, OSCE slides and class table 18.'],[18,'Spoon',24,'C','','The textbook prints 18 months as both typical age and red flag. CDC: at least 75% manage it by 2 years.'],[30,'Fork',0,'','Ask what the family eats with. Eating by hand is normal.','OSCE slides say 2½ years, class table 2.'],[36,'Knife',0,'','To spread or cut soft food.'],[48,'Fork and knife']],'toy'],
-['dress','o','Dressing',[[18,'Shoes off'],[30,'Shirt off'],[36,'Dresses with help'],[48,'Dresses alone'],[60,'Does up buttons']]],
+['dress','o','Dressing',[[18,'Shoes off'],[30,'Shirt off'],[36,'Dresses with help'],[48,'Dresses alone'],[60,'Does up buttons'],[72,'Ties shoe- laces',0,'','Many children wear sandals or Velcro, so ask if they have had the chance.','Scharf says 6. HealthLink BC says many still need help, so this step never counts against the child.']],'opt'],
 ['toil','o','Toilet',[[18,'Shows the need'],[30,'Dry by day',0,'','','OSCE slides, class table and the textbook table say 2½ years. Bedside notes and a textbook figure say 2.'],[42,'Goes alone',0,'','','OSCE slides and class table say 3½ years, bedside notes 3.'],[54,'Dry at night']]],
-['wash','o','Washing',[[36,'Washes hands'],[48,'Brushes teeth']]]
+['wash','o','Washing',[[36,'Washes hands'],[48,'Brushes teeth'],[60,'Bathes alone'],[72,'Combs hair',0,'','','From Scharf. The bedside notes, slides and milestones table stop at 5.']]]
 ].map(([id,d,name,S,o=''])=>({id,d,name,opt:o.includes('opt'),toy:o.includes('toy'),S:S.map(([m,t,fl,src,how,why,card])=>({m,t,fl,src,how,why,card}))}));
 
 const HX=[['wipe','WIPE','Wash hands, introduce yourself, ask permission, explain with empathy.'],['hobs','General observation','Well or sick, distinctive features, build and growth, eye contact, glasses, hearing aids, walking aids, special shoes.'],['hsense','Can the child see? Can the child hear?','Glasses, squint, ear infections, newborn hearing screen.'],['hlang','What is the first language?','Test speech in it.'],['hbirth','Pregnancy, birth and prematurity',''],['hfam','Family history','Consanguinity, late walkers or talkers, genetic conditions.'],['hplay','Toys ready, sit at eye level and play','Watch what the child does before you direct the task. Clear each toy before the next.']];
 const WR=[['wloss','Has lost a skill they once had','Red flag at any age.'],['whand','Preferred one hand before 12 months','Suggests weakness on the other side.'],['weye','Poor eye contact, or no response to you','Think of hearing loss and autism.'],['waut','By 12 months had no gestures, social smile, babble, bye-bye or pointing','Autism red flags at 1 year.'],['wrep','Routines or repetitive behaviour',''],['wpar','Parent is worried about development or hearing','']];
 const NX=[['xdom','Assess the other domains','To tell an isolated delay from a global one.'],['xhx','Full history and physical examination','Growth charts, head circumference, dysmorphic features, skin, tone, power, reflexes, spine, Gowers sign.'],['xddx','Think of causes','Motor: muscular dystrophy, cerebral palsy, spina bifida. Speech: hearing loss, autism, global delay.'],['xhear','Formal hearing and vision tests','Even if the newborn hearing screen was normal.'],['xck','Creatine kinase if motor delay','To look for muscular dystrophy, above all in boys.'],['xgen','Genetics if unexplained','Chromosomal microarray first. Fragile X if features or family history fit.'],['xmri','Brain imaging only if indicated','Focal signs, abnormal head size or loss of skills.'],['xtool','Developmental team for a standardised assessment','ASQ, Griffiths or Bayley. M-CHAT-R/F for autism at 16 to 30 months.'],['xmdt','Therapy and support','Physiotherapy, occupational therapy, speech and language therapy, special education, social worker.'],['xiq','IQ and adaptive skills if older than 5','']];
 
-const FIG={line:'<path class="fig" d="M50 12V88"/>',horizontal:'<path class="fig" d="M12 50H88"/>',circle:'<circle class="fig" cx="50" cy="50" r="37"/>',cross:'<path class="fig" d="M50 12V88M12 50H88"/>',square:'<path class="fig" d="M15 15H85V85H15Z"/>',triangle:'<path class="fig" d="M50 14L89 84H11Z"/>',colours:'<path fill="#d62828" d="M10 10h38v38H10z"/><path fill="#2347c5" d="M52 10h38v38H52z"/><path fill="#ffcd2e" d="M10 52h38v38H10z"/><path fill="#1f9d4d" d="M52 52h38v38H52z"/>'};
+const FIG={line:'<path class="fig" d="M50 12V88"/>',horizontal:'<path class="fig" d="M12 50H88"/>',circle:'<circle class="fig" cx="50" cy="50" r="37"/>',cross:'<path class="fig" d="M50 12V88M12 50H88"/>',square:'<path class="fig" d="M15 15H85V85H15Z"/>',triangle:'<path class="fig" d="M50 14L89 84H11Z"/>',diamond:'<path class="fig" d="M50 8L80 50 50 92 20 50Z"/>',colours:'<path fill="#d62828" d="M10 10h38v38H10z"/><path fill="#2347c5" d="M52 10h38v38H52z"/><path fill="#ffcd2e" d="M10 52h38v38H10z"/><path fill="#1f9d4d" d="M52 52h38v38H52z"/>'};
 const fig=n=>`<svg viewBox="0 0 100 100" aria-hidden="true">${FIG[n]}</svg>`;
 
 const half=y=>(y%1?(y>1?Math.floor(y):'')+'½':y);
@@ -180,7 +192,7 @@ const sh=m=>m===1.5?'6 wk':m===2?'8 wk':m<24?m+' mo':half(m/12)+' y';
 const lg=m=>m===1.5?'6 weeks':m===2?'8 weeks':m<24?half(m)+' months':half(m/12)+' years';
 const say=t=>t.replace(/- /g,'');
 // Age columns: [label, unit, from, to]
-const SET={old:[['1½','years',18,24],['2','years',24,36],['3','years',36,48],['4','years',48,60],['5','years',60,99]],baby:[['0–4','months',0,5],['6','months',5,9],['9','months',9,12],['12','months',12,15],['15','months',15,18],['18','months',18,24]]};
+const SET={old:[['1½','years',18,24],['2','years',24,36],['3','years',36,48],['4','years',48,60],['5','years',60,72],['6','years',72,999]],baby:[['0–4','months',0,5],['6','months',5,9],['9','months',9,12],['12','months',12,15],['15','months',15,18],['18','months',18,24]]};
 const TABS=['age','g','f','s','o','result'],HASH={age:'age',g:'gross',f:'fine',s:'speech',o:'social',result:'result'};
 // k[task] = index of best step, or -1-n when step n was missed and nothing below it is marked
 let st={y:null,m:0,ga:40,k:{},h:{},set:null},undo=null,tab='age';
@@ -195,17 +207,23 @@ const redNow=l=>{const a=age(),k=st.k[l.id];if(a===null||k===undefined)return[];
 
 const ageTxt=()=>{const c=chron();if(c===null)return'';const y=Math.floor(c/12),m=c%12;return[y?`${y} year${y>1?'s':''}`:'',m||!y?`${m} month${m===1?'':'s'}`:''].filter(Boolean).join(' ')};
 const round=v=>v<=2?v:v<24?Math.round(v):Math.round(v/6)*6;
+const med=s=>{s=[...s].sort((x,y)=>x-y);const n=s.length;return n%2?s[(n-1)/2]:(s[n/2-1]+s[n/2])/2};
 function level(d){
   const a=age(),M=ofD(d).filter(l=>st.k[l.id]!==undefined);
   if(!M.length)return{none:1,flags:[],n:0};
-  const T0=M.map(l=>{const k=st.k[l.id],n=l.S.length;if(k<0)return{v:l.S[-1-k].m*.75,miss:l.S[-1-k].m};const m=l.S[k].m,end=k===n-1||(l.opt&&k===n-2);return{v:m,end,cap:end&&a!==null&&m<a,open:end&&m>=60}});
-  const T=T0.some(t=>!t.cap)?T0.filter(t=>!t.cap):T0;
-  const s=T.map(t=>t.v).sort((x,y)=>x-y),n=s.length,v=round(n%2?s[(n-1)/2]:(s[n/2-1]+s[n/2])/2);
-  const under=T.every(t=>t.miss)?Math.min(...T.map(t=>t.miss)):0,least=!under&&T.filter(t=>t.open||t.cap).length*2>n;
-  const q=!least&&a!==null&&a>=12&&a<=60&&n>1?Math.round(v/a*100):null,flags=M.flatMap(l=>redNow(l).map(s=>[l,s]));
-  const Z=T.filter(t=>!t.end).map(t=>t.v),lo=round(Math.min(...Z)),hi=round(Math.max(...Z));
-  return{v,q,flags,n:M.length,least,txt:under?'below '+lg(under):(least?'at least ':'about ')+lg(v),short:(under?'<':'')+sh(under||v)+(least?'+':''),bad:flags.length>0||(q!==null&&q<70),slow:!least&&a!==null&&v<a*.85,range:Z.length>1&&hi-lo>12?[lo,hi]:null};
+  const flags=M.flatMap(l=>redNow(l).map(s=>[l,s]));
+  // one value per task: v = age reached, w = value used for the middle (a finished ladder cannot pull the child down)
+  let T=M.map(l=>{const k=st.k[l.id],n=l.S.length;
+    if(k<0){const m=l.S[-1-k].m;return{v:m*.75,w:m*.75,miss:m,skip:a!==null&&m>a+.25}}
+    const m=l.S[k].m,end=k===n-1||(l.opt&&k===n-2),top=end&&(a===null?m>=60:m>=a-12),due=!end&&(a===null||l.S[k+1].m<=a+.25); // due = a step expected by now was missed
+    return{v:m,w:a!==null&&!due&&(top||!end)?Math.max(m,a):m,end,due,open:top,skip:end&&!top}});
+  if(T.some(t=>!t.skip))T=T.filter(t=>!t.skip);
+  const n=T.length,under=T.every(t=>t.miss)?Math.min(...T.map(t=>t.miss)):0,least=!under&&T.filter(t=>t.open||t.skip).length*2>n;
+  const raw=least?(T.some(t=>t.due||t.miss)?med(T.map(t=>t.v)):Math.max(...T.map(t=>t.v))):med(T.map(t=>t.w)),v=round(raw),q=a!==null&&a>=12&&n>1?(raw>=a?100:Math.round(v/a*100)):null;
+  const Z=T.filter(t=>t.due||t.miss).map(t=>t.v),lo=round(Math.min(...Z)),hi=round(Math.max(...Z));
+  return{v,q,flags,n:M.length,least,qt:q===null?'':q>=100?'100 or more':least?'at least '+q:''+q,txt:under?'below '+lg(under):(least?'at least ':'about ')+lg(v),short:(under?'<':'')+sh(under||v)+(least?'+':''),bad:flags.length>0||(q!==null&&!least&&q<=70),slow:!least&&a!==null&&v<a*.85,range:Z.length>1&&hi-lo>12?[lo,hi]:null};
 }
+const band=q=>q>=85?['ok','Expected range']:q>70?['mid','Mild to moderate delay']:['low','Significant delay'];
 const K=Object.keys(DOM),nm=d=>({g:'gross motor',f:'fine motor',s:'speech',o:'social and cognitive'})[d];
 const lc=t=>/^(CDC|MRI|IQ|WIPE)/.test(t)?t:t[0].toLowerCase()+t.slice(1);
 const list=L=>L.length<2?L.join(''):L.slice(0,-1).join(', ')+(L.length>2||/ and /.test(L.join())?', and ':' and ')+L[L.length-1];
@@ -221,17 +239,17 @@ function verdict(){
   if(B.length&&S.length)why+=` Also behind in ${list(S.map(nm))}.`;
   if(W.length)why=(why+' Warning signs: '+W.map(w=>lc(w[1])).join('; ')+'.').trim();
   if(c>60)why=(why+' Older than 5: say you would order an IQ test.').trim();
-  const o=[];
-  if(T.length){
-    o.push(`I assessed ${T.length===4?'all four developmental domains':list(T.map(nm))+' development'} in a child${c!==null?' aged '+ageTxt():''}${a!==c?`, born at ${st.ga} weeks, corrected age ${Math.round(a)} months`:''}.`);
-    for(const d of T){const r=R[d],M=ofD(d).filter(l=>st.k[l.id]!==undefined),f=(l,s)=>`${lc(l.name)} (${lc(say(s.t))}, ${sh(s.m)})`,Y=M.filter(l=>st.k[l.id]>=0).map(l=>f(l,l.S[st.k[l.id]])),N=M.filter(l=>missed(l)!==null).map(l=>f(l,l.S[missed(l)]));
-      o.push(`${DOM[d][0]}: developmental age ${r.txt}${r.q&&r.q<100?`, developmental quotient ${r.q}`:''}.`+(Y.length?'\nCan do: '+Y.join('; ')+'.':'')+(N.length?'\nNot yet: '+N.join('; ')+'.':'')+(r.flags.length?'\nRed flag: '+r.flags.map(([l,s])=>`${lc(l.name)}, ${lc(say(s.t))} expected by ${lg(s.fl)}`).join('; ')+'.':'')+(r.range?`\nUneven, from ${lg(r.range[0])} to ${lg(r.range[1])} across tasks.`:''))}
-    o.push('Impression: '+head+'.'+(why?' '+why:''));
-    if(U.length)o.push(`To complete my examination I would assess ${list(U.map(nm))} development, to tell an isolated delay from a global one.`);
-    const nx=NX.filter(x=>st.h[x[0]]).map(x=>lc(x[1]));if(nx.length)o.push('Plan: '+nx.join('; ')+'.');
-  }
-  return{R,head,why,T,bad:B.length||S.length||W.length,text:o.join('\n\n')};
+  if(!T.length)return{R,head,why,T,text:'',html:'<p class="note">Your summary appears here once you mark a domain.</p>'};
+  const who=`${c!==null?`Child aged ${ageTxt()}`:'Child, age not set'}${a!==c?`, born at ${st.ga} weeks, corrected age ${Math.round(a)} months`:''}`;
+  const cap=t=>t[0].toUpperCase()+t.slice(1),short=cap(list(T.map(d=>`${nm(d)} is at ${R[d].txt}${R[d].qt?` (DQ ${R[d].qt})`:''}`)))+'.';
+  const nx=NX.filter(x=>st.h[x[0]]).map(x=>x[1]),left=U.length?`${cap(list(U.map(nm)))}, to tell an isolated delay from a global one.`:'';
+  const dom=T.map(d=>({d,r:R[d],L:ofD(d).filter(l=>st.k[l.id]!==undefined).map(l=>{const k=st.k[l.id],mi=missed(l),n=mi===null?null:l.S[mi],red=n&&a!==null&&n.fl&&a>=n.fl;return{n:l.name,y:k>=0?l.S[k]:null,x:n&&(a===null||n.m<=a+.25)?n:null,red}})}));
+  const imp=head+'.'+(why?' '+why:'');
+  const text=['DEVELOPMENTAL ASSESSMENT\n'+who,'IN SHORT\n'+short,...dom.map(({d,r,L})=>`${DOM[d][0].toUpperCase()}: ${r.txt}${r.qt?`, DQ ${r.qt}`:''}\n`+L.map(l=>`• ${l.n}: ${[l.y?`can do ${lc(say(l.y.t))}`:'',l.x?`not yet ${lc(say(l.x.t))} (${sh(l.x.m)}${l.red?', red flag':''})`:''].filter(Boolean).join('; ')||'above age'}`).join('\n')),'IMPRESSION\n'+imp,left?'STILL TO ASSESS\n'+left:'',nx.length?'PLAN\n'+nx.map(x=>'• '+x).join('\n'):''].filter(Boolean).join('\n\n');
+  const html=`<p class="who">${who}</p><p class="brief">${short}</p>`+dom.map(({d,r,L})=>`<section><h3>${DOM[d][0]}<span class="${r.bad?'bad':''}">${cap(r.txt)}${r.qt?` · DQ ${r.qt}`:''}</span></h3><table><thead><tr><th>Task</th><th>Can do</th><th>Not yet</th></tr></thead><tbody>${L.map(l=>`<tr><th scope="row">${l.n}</th><td>${l.y?`${say(l.y.t)} <small>${sh(l.y.m)}</small>`:'–'}</td><td class="${l.red?'red':''}">${l.x?`${say(l.x.t)} <small>${sh(l.x.m)}${l.red?', red flag':''}</small>`:'–'}</td></tr>`).join('')}</tbody></table>${r.range?`<p class="note">Uneven: tasks range from ${lg(r.range[0])} to ${lg(r.range[1])}.</p>`:''}</section>`).join('')+`<section class="imp"><h3>Impression</h3><p>${imp}</p></section>${left?`<section><h3>Still to assess</h3><p>${left}</p></section>`:''}${nx.length?`<section><h3>Plan</h3><ul>${nx.map(x=>`<li>${x}</li>`).join('')}</ul></section>`:''}`;
+  return{R,head,why,T,text,html};
 }
+const all=R=>{const a=age();return a!==null&&a>=12&&K.every(d=>R[d].q!==null&&R[d].q!==undefined)?Math.round(K.reduce((s,d)=>s+Math.min(a,R[d].v),0)/K.length/a*100):null};
 
 // ---------- screens ----------
 const ticks=(L,c='')=>L.map(([id,t,s])=>`<label class="tick ${c}"><input type="checkbox" id="h-${id}" data-h="${id}" ${st.h[id]?'checked':''}><div><b>${t}</b>${s?`<span>${s}</span>`:''}</div></label>`).join('');
@@ -244,7 +262,7 @@ function vAge(){
 <p class="note">${a===null?'':c>60?'Older than 5: say you would order an IQ test. The table still helps to describe skills.':a!==c?`Corrected age ${Math.round(a)} months.${st.ga>=32&&c>=12?' Some teachers stop correcting at 1 year for babies born at 32 to 36 weeks. Most sources go on to 2.':' Used until 2 years.'}`:st.ga<37?'From 2 years, use the actual age.':''}</p>
 <div class="q"><h2>Which domain?</h2><div class="go">${R.map(([d,r])=>`<button id="go-${d}" data-go="${d}">${DOM[d][0]}<span>${r.none?'':r.short}</span></button>`).join('')}</div></div>
 <details class="box" id="hx" ${st.hx?'open':''}><summary>Before you touch the child</summary>${ticks(HX)}</details>
-<div class="acts" style="margin-top:24px"><button class="plain" id="b-new">Clear for a new child</button></div>`;
+<div class="acts" style="margin-top:24px"><button class="plain" id="b-dq">Quotient calculator</button><button class="plain" id="b-new">Clear for a new child</button></div>`;
 }
 function vDom(d){
   const s=setNow(),C=SET[s],a=age(),ci=a===null?-1:C.findIndex((c,i)=>a+.25>=c[2]&&(a+.25<c[3]||i===C.length-1));
@@ -258,23 +276,33 @@ function vDom(d){
 <tr class="s">${C.map((c,i)=>{const X=V.filter(x=>x.m>=c[2]&&x.m<c[3]);return`<td class="${i===ci?'now':''}">${X.length?`<div>${X.map(cell).join('')}</div>`:''}</td>`}).join('')}</tr>${none&&first>0?`<tr><td colspan="${C.length}" class="dn">Below this table. <button data-set="baby" id="dn-${l.id}">Show the baby steps</button></td></tr>`:''}`}).join('');
   return`<h1 tabindex="-1" id="h1">${DOM[d][0]}</h1><p class="lead"><b>Tap the best step the child can do.</b> ${DOM[d][2]}</p>
 <p class="how"><span><i style="background:var(--blue)"></i>can do</span><span><i style="background:var(--redbg)"></i>behind age</span><span><i style="background:#c9211e"></i>red flag</span><span><i style="background:var(--yel)"></i>child's age</span></p>
-<div class="seg" role="group" aria-label="Age range"><button id="set-baby" data-set="baby" aria-pressed="${s==='baby'}">Baby</button><button id="set-old" data-set="old" aria-pressed="${s==='old'}">18 months to 5 years</button></div>
+<div class="seg" role="group" aria-label="Age range"><button id="set-baby" data-set="baby" aria-pressed="${s==='baby'}">Baby</button><button id="set-old" data-set="old" aria-pressed="${s==='old'}">18 months to 6 years</button></div>
 <table id="lad" class="${s}"><thead><tr>${C.map((c,i)=>`<th class="${i===ci?'now':''}">${c[0]}<small>${c[1]}</small></th>`).join('')}</tr></thead><tbody>${body}</tbody></table>`;
 }
 function vRes(){
-  const v=verdict(),a=age(),pc=m=>Math.min(100,Math.max(0,m/60*100));
+  const v=verdict(),a=age(),pc=m=>Math.min(100,Math.max(0,m/72*100)),o=all(v.R);
   return`<h1 tabindex="-1" id="h1">${v.head}</h1>${v.why?`<p style="margin-top:10px">${v.why}</p>`:''}
 <div class="res">${K.map(d=>{const r=v.R[d];return`<button id="r-${d}" data-go="${d}"><b>${DOM[d][1]}</b><div class="trk">${r.none?'':`<i style="width:${pc(r.v)}%"></i>${a!==null&&r.v<a&&!r.least?`<u style="left:${pc(r.v)}%;width:${pc(a)-pc(r.v)}%"></u>`:''}`}${a===null?'':`<s style="left:${pc(a)}%"></s>`}</div><span class="${r.bad?'bad':''}">${r.none?'Not tested':r.short}</span></button>`}).join('')}</div>
 <p class="note">${a===null?'':`The yellow marker is the child's age, ${lg(round(a))}.`} Tap a domain to go back to it.</p>
+<div class="q"><h2>Developmental quotient</h2>${a!==null&&a<12?'<p class="note">Not used under 1 year, because a few weeks change it too much.</p>':!v.T.length||a===null?'<p class="note">Set the age and mark a domain, or use the calculator.</p>':`<div class="dq">${v.T.map(d=>{const r=v.R[d];if(r.q===null)return`<div><b>${DOM[d][1]}</b><strong>–</strong><span>Mark at least 2 tasks</span></div>`;const b=r.least&&r.q<85?['','Mark more tasks']:band(r.q);return`<div class="${b[0]}"><b>${DOM[d][1]}</b><strong>${r.least&&r.q<100?'≥ ':''}${r.q>=100?'100+':r.q}</strong><span>${b[1]}<small>${lg(r.v)} ÷ ${ageShort()} × 100</small></span></div>`}).join('')}${o===null?'':`<div class="tot"><b>Average</b><strong>${o}</strong><span>All 4 domains<small>Hides a delay in one domain, so read each row</small></span></div>`}</div>`}
+<button class="plain" id="b-dq">Open the calculator</button></div>
+<div class="q"><h2>What to say to the examiner</h2><div id="sum">${v.html}</div><div class="acts"><button class="main" id="b-copy" ${v.text?'':'disabled'}>Copy summary</button></div></div>
 <details class="box" id="wr" ${st.wr?'open':''}><summary>Any warning signs?</summary>${ticks(WR,'warn')}</details>
 <details class="box" id="nx" ${st.nx?'open':''}><summary>Next steps to arrange</summary>${ticks(NX)}</details>
-<div class="q"><h2>What to say to the examiner</h2><div id="sum"></div><div class="acts"><button class="main" id="b-copy">Copy summary</button><button class="plain" id="b-new">Clear for a new child</button></div></div>`;
+<div class="acts" style="margin-top:22px"><button class="plain" id="b-new">Clear for a new child</button></div>`;
+}
+const ageShort=()=>{const a=age(),c=chron();return a!==c?Math.round(a)+' months':ageTxt()};
+// stand-alone quotient calculator
+let dq=null;
+function calc(){
+  const o=(n,v)=>[...Array(n).keys()].map(i=>`<option ${i===v?'selected':''}>${i}</option>`).join(''),row=(t,y,m)=>`<fieldset><legend>${t}</legend><label for="${y}">Years<select id="${y}">${o(8,dq[y])}</select></label><label for="${m}">Months<select id="${m}">${o(12,dq[m])}</select></label></fieldset>`;
+  const D=dq.dqy*12+dq.dqm,A=dq.dqa*12+dq.dqn,q=A?Math.round(D/A*100):null,b=q===null?null:band(q);
+  $('d-c').innerHTML=`<h2 id="d-h">Developmental quotient</h2><p class="note">Developmental age ÷ actual age × 100</p>${row('Developmental age','dqy','dqm')}${row('Actual age (corrected if under 2 and born early)','dqa','dqn')}<div class="dq" role="status">${q===null?'<div><b></b><strong>–</strong><span>Enter the actual age</span></div>':`<div class="${b[0]}"><b>DQ</b><strong>${q}</strong><span>${b[1]}<small>${D} ÷ ${A} months × 100</small></span></div>`}</div><p class="note">85 or more is the expected range, 71 to 84 mild to moderate delay, 70 or less significant delay. ${A&&A<12?'<b>Under 1 year it is unreliable: a few weeks change it a lot.</b>':A>60?'<b>After 5, ask for IQ and adaptive skills testing instead.</b>':'Only a standardised test can confirm a delay.'}</p>`;
 }
 const next=()=>TABS[TABS.indexOf(tab)+1];
 function draw(focus){
   const keep=focus&&$(focus),y0=keep&&keep.getBoundingClientRect().top;
   $('view').innerHTML=tab==='age'?vAge():tab==='result'?vRes():vDom(tab);
-  if($('sum'))$('sum').textContent=verdict().text||'Your spoken summary appears here once you mark a domain.';
   $('foot').hidden=tab!=='result';$('slots').style.display=tab==='age'?'flex':'none';$('view').style.paddingBottom=tab==='age'?'16px':'';
   document.querySelector('#tabs .w').innerHTML=TABS.map(t=>{const r=DOM[t]&&level(t);return`<button role="tab" id="t-${t}" data-go="${t}" aria-selected="${t===tab}" class="${r?.bad?'bad':''}">${t==='age'?'Age':t==='result'?'Result':DOM[t][1]}<b>${t==='age'?(age()===null?'':sh(chron()<24?chron():Math.floor(chron()/6)*6)):r?(r.none?'':r.short):''}</b></button>`}).join('');
   const r=DOM[tab]&&level(tab),n=next(),ready=st.y!==null;
@@ -306,11 +334,12 @@ $('app').addEventListener('click',async e=>{
   if(D.card){$('d-c').innerHTML=D.card==='colours'?'<div class="sw">'+['#d62828','#2347c5','#ffcd2e','#1f9d4d'].map(c=>`<i style="background:${c}"></i>`).join('')+'</div>':fig(D.card);return}
   if(b.id==='d-x')return $('dlg').close();
   if(b.id==='b-n')return go(next());
+  if(b.id==='b-dq'){const a=Math.round(age()??48),t=K.map(level).find(r=>!r.none),v=Math.round(t?t.v:a);dq={dqy:Math.floor(v/12),dqm:v%12,dqa:Math.floor(a/12),dqn:a%12};calc();$('dlg').showModal();$('dlg').scrollTop=0;return}
   if(b.id==='b-new'){const old=JSON.stringify(st);st={...st,y:null,m:0,ga:40,k:{},h:{},set:null,wr:undefined,nx:undefined};go('age');draw();return toast('Cleared',()=>{st=JSON.parse(old);draw()})}
   if(b.id==='t-u'){undo?.();$('toast').hidden=true;return}
-  if(b.id==='b-copy'){try{await navigator.clipboard.writeText($('sum').textContent);toast('Summary copied')}catch{const r=document.createRange();r.selectNodeContents($('sum'));const s=getSelection();s.removeAllRanges();s.addRange(r);toast('Press and hold the summary to copy it')}}
+  if(b.id==='b-copy'){try{await navigator.clipboard.writeText(verdict().text);toast('Summary copied')}catch{const r=document.createRange();r.selectNodeContents($('sum'));const s=getSelection();s.removeAllRanges();s.addRange(r);toast('Press and hold the summary to copy it')}}
 });
-$('app').addEventListener('change',e=>{const h=e.target.dataset.h;if(h){st.h[h]=e.target.checked;for(const i of['hx','wr','nx'])if($(i))st[i]=$(i).open;draw(e.target.id)}if(e.target.id==='ga'){st.ga=+e.target.value;st.set=null;draw('ga')}});
+$('app').addEventListener('change',e=>{if(e.target.id in(dq||{})){dq[e.target.id]=+e.target.value;calc();return $(e.target.id).focus()}const h=e.target.dataset.h;if(h){st.h[h]=e.target.checked;for(const i of['hx','wr','nx'])if($(i))st[i]=$(i).open;draw(e.target.id)}if(e.target.id==='ga'){st.ga=+e.target.value;st.set=null;draw('ga')}});
 const start=d=>{let s=d?.h?d:null;try{if(!s)s=JSON.parse(localStorage.getItem(KEY));}catch{}if(s)st={...st,...s};page()};
 start();
 
